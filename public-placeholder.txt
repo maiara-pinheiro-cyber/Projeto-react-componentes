@@ -1,0 +1,1 @@
+Este projeto usa a estrutura padrão do Create React App. Se você já tiver criado o projeto com npx create-react-app, copie a pasta src e o package.json para ele.
